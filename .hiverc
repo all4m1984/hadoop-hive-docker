@@ -1,0 +1,15 @@
+-- Hive initialization script
+-- This file is loaded automatically when Hive CLI starts
+
+-- Enable local/fetch mode for queries (avoids MapReduce for simple queries)
+SET hive.fetch.task.conversion=more;
+SET hive.exec.mode.local.auto=true;
+SET mapreduce.framework.name=local;
+SET hive.fetch.task.aggr=true;
+
+-- Display column headers in results
+SET hive.cli.print.header=true;
+
+-- Show current database in prompt
+SET hive.cli.print.current.db=true;
+
